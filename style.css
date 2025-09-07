@@ -1,0 +1,70 @@
+/* table ,th,td{
+    border: 2px solid blue;
+    border-spacing: 3px; 
+    background-color:black;
+    color:white;
+
+} */
+/* 
+table{
+    border:2px solid blue;
+    border-spacing: 5px;
+}
+
+table{
+    border-spacing: 10px;
+    width: 30%;
+    padding: 5px;
+}
+td,tr{
+    text-align: center;
+
+}
+
+/* .abc{
+    background-color: aqua;
+    color: white;
+} */
+ /* .abc{
+    background-color: brown;
+    color: white;
+ } */
+
+
+
+ table,th,td{
+    border: 2px solid blue;
+
+
+ }
+ table{
+    border-collapse:collapse;
+    background-color: black;
+    color: white;
+    border-spacing: 5px;
+    width: 30;
+    padding: 5px;
+
+
+ }
+td:hover{
+    background-color: chartreuse;
+    transform: scale(1.4);
+    transition: 3s;
+
+}
+th:hover{
+    background-color: chartreuse;
+    transform: scale(1.4);
+    transition: 3s;
+
+}
+
+ td,th{
+    text-align: center;
+    padding: 3px;
+ }
+ .abc{
+    background-color: aqua;
+    color: tomato;
+ }
